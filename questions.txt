@@ -1,0 +1,7 @@
+What is the capital of France?|Paris
+What is 5 multiplied by 6?|30
+What language are we learning?|Python
+What is 10 + 15?|25
+What planet do we live on?|Earth
+What is my name|Aydin
+What is my name?|Aydin
